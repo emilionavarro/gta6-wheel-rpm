@@ -1,0 +1,8 @@
+/target/
+*.dll
+*.exe
+*.log
+*.pdb
+*.zip
+.env
+*.bgra
